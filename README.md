@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Waqar Ahmad 👋
 
-<!--
-**Waqarahmd222/Waqarahmd222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year BSCS Student
+🔐 Cybersecurity & Networking Enthusiast
+🌐 CCNA Certified
+🛡️ Learning Ethical Hacking & Security Operations
 
-Here are some ideas to get you started:
+I am passionate about cybersecurity, networking, and threat detection. Currently, I am building hands-on skills in areas like SIEM, Linux, network security, and penetration testing. I enjoy learning through labs, practical projects, and continuous self-study.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Technologies
+
+* Networking Fundamentals (TCP/IP, DNS, HTTP/HTTPS)
+* Wazuh SIEM
+* Linux (Kali Linux / Ubuntu)
+* Nmap & Wireshark
+* Security Monitoring
+* Vulnerability Assessment Basics
+* Incident Analysis Concepts
+
+## Current Goals
+
+* Strengthen practical cybersecurity skills
+* Build real-world security projects
+* Gain internship/job experience in cybersecurity or networking
+* Grow into a professional Security Analyst / Ethical Hacker
+
+## Projects
+
+* Wazuh SIEM Monitoring Lab
+* Network Scanning & Enumeration Practice
+* Cybersecurity Learning Labs
+
+> “Consistency beats motivation.”
+
+Thanks for visiting my profile.
